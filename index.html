@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<title>Takumi Japanese Culinary Academy</title>
+	<!-- External CSS -->
+	<link rel="stylesheet" href="styles.css">	
+</head>
+<body>
+	<!-- Main Navigation (Used this link for making the navigation bar https://www.w3schools.com/howto/howto_make_a_website.asp) -->
+	<header class="navbar">
+		<div class="container nav-container">
+			<a href="#home" class="logo">
+				<span class="logo-mark">匠</span>  
+				<div class="logo-text">
+					<span class="brand-name">TAKUMI</span> 
+					<div class="brand-sub">Culinary Academy</div>
+				</div>
+			</a>
+			<nav class="nav-links">
+					<a href="#home" class="active">Home</a>
+					<a href="#courses">Courses</a>
+					<a href="#about">About Sensei</a>
+					<a href="#recipes">Recipes & Tips</a>
+					<a href="#gallery">Gallery</a>
+					<a href="#contact" class="btn-nav">Enroll Now</a>
+				</nav>
+			</div>
+		</header> 
+	
+	<!-- Page 1: Home (Page 1 to Page 6 I used this link to make the layout of my website https://www.w3schools.com/html/html_div.asp) (and also https://www.w3schools.com/html/html5_semantic_elements.asp) -->
+	<section id="home" class="intro-section">
+		<div class="container intro-content">
+				<span class="tagline">Authentic Japanese Culinary Arts</span>
+				<h1>Master the Art of Traditional Japanese Cooking</h1>
+				<p>From knife precision to perfect dashi broth,learn ancient washoku techniques from master chefs in hands-on masterclasses.</p>
+				<div class="intro-buttons">
+				<a href="courses" class="btn btn-primary">Explore Courses</a>
+				<a href="about" class="btn btn-secondary">Meet the Master</a>
+			</div>
+		</div>
+</section>
+
+	<!-- Page 2: Courses -->
+	<section id="courses" class="section bg-light">
+		<div class="container">
+			<div class="section-title">
+				<h2>Our Culinary Programs</h2>
+				<p>Designed for aspiring chefs, and sushi purists.</p>
+			</div>
+	
+			<div class="grid grid-3">
+			<div class="card">
+				<div class="card-tag">Beginner</div>
+				<h3>Sushi Foundations</h3>
+				<p>Learn rice seasoning, nigiri shaping, classic maki rolls, and raw fishing handling safety</p>
+				<ul class="card-info">
+					<li><strong>Duration:</strong> 4 Weeks</li>
+					<li><strong>Level:</strong> Introductory</li>
+					<li><strong>Price:</strong> $185</li>
+				</ul>
+				<a href="contact" class="card-link">View Syllabus &#8594;</a> <!-- https://www.w3schools.com/charsets/ref_utf_arrows.asp -->
+			</div>
+			
+			<div class= "card">
+				<div class="card-tag">Intermediate</div>
+				<h3>Ramen & Broth Mastery</h3>
+				<p>Craft Tonkotsu, Shoyu, and Miso broths from scratch, plus hand-pulled noodles and chasu pork.</p>
+				<ul class="card-info">
+					<li><strong>Duration:</strong> 6 Weeks</li>
+					<li><strong>Level:</strong> Intermediate</li>
+					<li><strong>Price:</strong> $249</li>
+				</ul>
+				<a href="contact" class="card-link">View Syllabus &#8594;</a>
+			</div>
+			
+			<div class="card">
+				<div class="card-tag">Masterclasses</div>
+				<h3>Washoku & Kaiseki Artistry</h3>
+				<p>Master multi-course Japanese haute cuisine, seasonal plating, and refined knife work.</p>
+				<ul class="card-info">
+					<li><strong>Duration:</strong> 8 Weeks</li>
+					<li><strong>Level:</strong> Advanced</li>
+					<li><strong>Price:</strong> $300</li>
+				</ul>
+				<a href="contact" class="card-link">View Syllabus &#8594;</a>
+				</div>
+			</div>
+		</div>
+	</section>
+
+	<!-- Page 3: About Sensi -->
+	<section id="about" class="section">
+		<div class="conatiner grid grid-2 align-center">
+			<div class="about-text">
+				<span class="sub-heading">Heritage & Craft</span>
+				
+			 <div class="about-chef-photo">
+			  <img src="images/Chef Kenji Takahashi.png" alt="Chef Kenji Takahashi preparing food">
+			</div>
+			
+				<h2>Guided by Chef Kenji Takahashi</h2>
+				<p>With over 25 years experience in Koyoto and Tokyo fine dining establishments, Sensi Takahashi founded the Takumi Academy to share the outlook of <em>Omotenashi</em> (mindful hospitlity) and authentic culinary mastery. Founded in 2014, our state-of-the-art kitchen space has trained over 4,500 home cooks, aspiring chefs, and food enthusiasts from all around the globe.</p>
+				<blockquote class="quote">
+					"Japanese cooking is not just preparing food-it is honoring the ingredient, the season, and the guest."
+				</blockquote>
+			</div>
+			
+			<div class="about-badge-box">
+				<div class="badge-card">
+					<span class="badge-number">25+</span>
+					<span class="badge-text">Years of Culinary Experience</span>
+				</div>
+				<div class="badge-card">
+					<span class="badge-number">1,200+</span>
+					<span class="badge-text">Graduated Students</span>
+				</div>
+			</div>
+		</section>
+		
+		<!-- Page 4: Recipes & Tips -->
+		<section id="recipes" class="section bg-light">
+			<div class="container">
+				<div class="section-title">
+					<h2>Free Recipes & Culinary  Tips</h2>
+					<p>Start practicing fundamental washoku techniques in your home kitchen.</p>
+				</div>
+				
+				<div class="grid grid-2">
+					<article class="recipe-card">
+						<h3>The Golden Dashi Stock</h3>
+						<p class="recipe-description">The soul of Japanese soup dishes made with Kombu help and Katsuobushi bonito flakes.</p> <!--https://www.w3schools.com/html/html_classes.asp -->
+						<ol class="recipe-steps">
+							<li>Soak 10g Kombu in 1 litre of cold water for 30 minutes.</li>
+							<li>Slowly heat until just before boiling, then remove the Kombu.</li>
+							<li>Add 15g Katsuobushi, simmer for 1 minute, turn off heat, and strain.</li>
+						</ol>
+					</article>
+					
+					<article class="recipe-card">
+						<h3>Perfect Sumeshi (Sweet Rice)</h3>
+						<p class="recipe-description">Balanced seasoned short-grain rice with shiny gloss and ideal texture.</p>
+						<ol class="recipe-steps">
+							<li>Wash Japanese short-grain rice until water runs completely clear.</li>
+							<li>Cook with a 1:1 water ratio with a small piece of Kombu.</li>
+							<li>Fold in warm rice vinegar, sugar, and sea salt while fanning to cool</li>
+						</ol>
+					<article>
+				</div>
+			</div>
+		</section>
+		
+		<!-- Page 5: Student Gallery -->
+		<section id="gallery" class="section">
+			<div class="container">
+				<div class="section-title">
+					<h2>Student Works & Life</h2>
+					<p>A peek inside our kitchen studio and student creations.</p>
+				</div>
+				
+				<div class="grid grid-3 gallery-grid">
+					<div class="gallery-item">
+						<img src="images/sashimi.jpg" alt="Fresh Sashimi Platter">
+						<div class="gallery-placeholder">Fresh Sashimi Platter</div>
+					</div>
+					<div class="gallery-item">
+						<img src="images/ramen.jpg" alt="Handcrafted Tonkotsu Ramen"> 
+						<div class="gallery-placeholder">Handcrafted Tonkotsu Ramen</div>
+					</div>
+					<div class="gallery-item">
+						<img src="images/knife practice.png" alt="Precision Knife Practice">
+						<div class="gallery-placeholder">Precision Knife Practice</div>
+					</div>
+					<div class="gallery-item">
+						<img src="images/Nigiri Shaping Workshop.png" alt="Nigiri Shaping Workshop">
+						<div class="gallery-placeholder">Nigiri Shaping Workshop</div>
+					</div>
+					<div class="gallery-item">
+						<img src="images/matcha presentation.png" alt="Matcha Dessert Presentation">
+						<div class="gallery-placeholder">Matcha Dessert Presentation</div>
+					</div>
+					<div class="gallery-item">
+						<img src="images/kitchen workshop.png" alt="Kitchen Studio Workshop">
+						<div class="gallery-placeholder">Kitchen Studio Workshop</div>
+					</div>
+				</div>
+			</div>
+		</section>
+		
+		<!-- Page 6: Contact & Enrollment (I used the codes as a guide https://www.w3schools.com/howto/howto_css_login_form.asp) -->
+		<section id="contact" class="section bg-dark">
+			<div class="container grid grid-2">
+				<div class="contact-info">
+					<h2>Enrollment & Inquiries</h2>
+					<p>Join an upcoming cohort or request a private workshop booking.</p>
+					
+					<div class="info-list">
+						<p><strong>Location:</strong> 742 Culinary Way, Tsukiji District Tokyo</p>
+						<p><strong>Email:</strong> admissions@takumiacademy.edu</p>
+						<p><strong>Phone:</strong> +1 (800) 298-4565</p>
+						<p><strong>Hours:</strong> Monday-Saturday: 8:00 AM - 6:00PM | Sunday: Closed</p>
+					</div>
+				</div>
+				
+				<form class="contact-form" action="#" method="post">
+					<div class="form-group">
+						<label for="name">Full Name</label>
+						<input type="text" id="name" required placeholder="Your Name">
+					</div>
+					
+					<div class="form-group">
+						<label for="email" id="email" required placeholder="you@example.com"></label>
+					</div>
+					
+					<div class="form-group">
+						<label for="course">Select Program</label>
+						<select id="course">
+							<option>Sushi Foundations (4 Weeks)</option>
+							<option>Ramen & Broth Mastery(6 Weeks)</option>
+							<option>Washoku & Kaiseki Artistry (8 Weeks)</option>
+						</select>
+					</div>
+					
+					<div class="form-group">
+						<label for="message">Message / Questions</label>
+						<textarea id="message" rows="4" placeholder="Tell us about your cooking experience..."></textarea>
+					</div>
+					
+					<button type="submit" class="btn btn-primary btn-full">Submit Application</button>
+				</form>
+			</div>
+		</section>
+		
+		<!-- Footer -->
+		<footer class="footer">
+			<div class="container footer-content">
+				<p>&copy; 2026 Takumi Japanese Culinary Academy. All Rights Reserved.</p>
+				<div class="footer-links">
+					<a href="#home">Home</a>
+					<a href="#courses">Courses</a>
+					<a href="#contact">Contact</a>
+				</div>
+			</div>
+		</footer>
+		
+</body>
+</html>
+		
+						
+						
+					
+		
+		
+				
+
+
+		
+	
+
+
+			
+		
+			
+			
+		  
+	
+	
+			
+			
+		
+	
+			
+			
+				
+		
+		
+	
